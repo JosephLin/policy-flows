@@ -80,6 +80,12 @@ pointer sweep finds all 36.
   laptop widths (about 821–1,200 px) it wraps to two rows instead of spilling off
   and clipping the toggles.
 
+### 2026-11-28 · 12. Demo taken down
+
+- GitHub Pages is turned off, so josephlin.github.io/policy-flows returns 404. The
+  repo stays public and nothing was removed from it; re-enabling Pages with source
+  `main` / root restores the demo.
+
 ## Next
 
 1. **More landmarks**: further rounds toward the 94 items, as many as stay

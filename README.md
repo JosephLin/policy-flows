@@ -1,7 +1,7 @@
 # Policy Flows
 
-Live demo: https://josephlin.github.io/policy-flows/ (unofficial prototype, served by
-GitHub Pages from `main`).
+No live demo: the public GitHub Pages site (josephlin.github.io/policy-flows) was
+taken down on 2026-11-28. Run it locally (below).
 
 A prototype of an info-view map for a city's policy platform, modeled on the
 resource overlays in SimCity and Cities: Skylines. Each policy is a hex island, and
@@ -39,7 +39,8 @@ static server works, but this one disables browser caching, so edits show on rel
 
 ## Hosting
 
-GitHub Pages serves the repo root of `main` as-is; `.nojekyll` stops Jekyll from
-processing the files. A push to `main` redeploys the public site, so changes go
-through a branch and PR from here on. `build_artifact.py` is only for the private
+Not hosted. From 2026-10-23 to 2026-11-28, GitHub Pages served the repo root of
+`main` as-is (`.nojekyll` stops Jekyll from processing the files). Pages is now
+turned off; to bring the demo back, re-enable it in the repo settings with source
+`main` / root. Changes still go through a branch and PR. `build_artifact.py` is only for the private
 claude.ai artifact copy, which was published once early on and isn't kept in sync.
