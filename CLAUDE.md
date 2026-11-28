@@ -11,7 +11,7 @@ steps: `ROADMAP.md`. Before/after screenshots: `docs/milestones/`.
 - `swiftc -O tools/sbs.swift -o /tmp/sbs && /tmp/sbs before.png after.png out.png "Title"`:
   composes a milestone pair. Compile it; the Swift interpreter crashes on it.
 - `python3 build_artifact.py`: copies the site into `data/work/artifact/` for the
-  old private claude.ai artifact. Optional; the public demo is GitHub Pages.
+  old private claude.ai artifact. Optional; there is no public demo (Pages was turned off 2026-11-28).
 
 No build step and no test suite. Verify by running the page and checking:
 - the console is clean;
@@ -31,7 +31,8 @@ No build step and no test suite. Verify by running the page and checking:
 
 ## Invariants
 
-- GitHub Pages serves `main` as-is, so every push to `main` is a deploy. Work on
+- GitHub Pages is off (2026-11-28), so `main` is no longer a deploy. If Pages is
+  re-enabled, it serves `main` as-is and every push is a deploy again. Work on
   a branch, open a PR, and rebase-merge.
 - Scene colors (sky, sea, grass, rock) come from `PALETTE` in `scene.js` through
   `tone()`, not from CSS, so 夜晚 works in either page theme. Resource colors
@@ -61,6 +62,6 @@ No build step and no test suite. Verify by running the page and checking:
 - **No cloud shadows.** Shadow-only clouds read as dark stains on the water.
 - **Boat loop and turbine islet are sized to clear each other.** Measured: hulls
   stay at least 0.24 from the islet and 0.51 from any island foam.
-- **Pages caches files for 10 minutes** (`max-age=600`), so a viewer can briefly
+- **Pages cached files for 10 minutes** (`max-age=600`), so a viewer could briefly
   get a mix of old and new files after a deploy. Versioned URLs were declined;
-  a hard refresh fixes it.
+  a hard refresh fixed it. This applies again if Pages is re-enabled.
